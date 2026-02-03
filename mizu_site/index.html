@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MIZUテック | 株式会社bis</title>
+    <style>
+        :root {
+            --ukon: #FABF14;   /* 鬱金色 */
+            --koiai: #0F2540;  /* 濃藍 */
+            --bis-gray: #333;
+        }
+        body { font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", sans-serif; margin: 0; color: var(--bis-gray); line-height: 1.8; }
+        
+        /* Header: 3つのロゴを配置 */
+        header { 
+            background: #fff; 
+            padding: 15px 20px; 
+            display: flex;
+            justify-content: space-between; 
+            align-items: center;
+            border-bottom: 1px solid #eee;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            gap: 10px;
+        }
+        /* 各ロゴのサイズ調整 */
+        .header-logo-mizu { height: 40px; width: auto; }
+        .header-logo-kb   { height: 45px; width: auto; } /* KOBE BUILDERS */
+        .header-bis-logo { height: 30px; width: auto; }
+
+        /* Hero Section */
+        .hero { 
+            background: #ffffff; 
+            text-align: center; 
+            padding: 60px 20px;
+            border-bottom: 5px solid var(--ukon);
+        }
+        .main-logo-container { margin-bottom: 30px; }
+        .img-hero-logo { 
+            width: 100%; 
+            max-width: 500px; 
+            height: auto;
+            filter: drop-shadow(0 5px 15px rgba(0,0,0,0.05));
+        }
+        .hero-subtext {
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: var(--koiai);
+            margin-top: 20px;
+        }
+
+        /* Content */
+        .container { max-width: 900px; margin: 0 auto; padding: 40px 20px; }
+        h2 { color: var(--koiai); }
+        .flex-box { display: flex; gap: 30px; flex-wrap: wrap; margin-top: 40px; }
+        .card { flex: 1; min-width: 300px; background: #fff; border: 1px solid #eee; padding: 25px; border-radius: 12px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); }
+        .card h3 { color: var(--koiai); border-left: 5px solid var(--ukon); padding-left: 15px; }
+
+        /* CTA Buttons */
+        .cta-section { background: var(--koiai); color: #fff; text-align: center; padding: 60px 20px; }
+        .btn-group { display: flex; flex-direction: column; gap: 20px; align-items: center; margin-top: 30px; }
+        .btn { display: inline-block; width: 320px; padding: 20px 0; font-size: 1.3rem; font-weight: bold; text-decoration: none; border-radius: 50px; transition: 0.3s; }
+        
+        .btn-phone { background: #28a745; color: #fff; }
+        .btn-mail { background: #007bff; color: #fff; }
+        .btn-bis { background: var(--ukon); color: var(--koiai); border: 2px solid var(--ukon); margin-top: 10px; }
+        
+        .btn:hover { transform: translateY(-3px); box-shadow: 0 10px 20px rgba(0,0,0,0.2); opacity: 0.9; }
+
+        footer { text-align: center; padding: 30px; background: #f8f8f8; font-size: 0.8rem; border-top: 1px solid #eee; color: var(--koiai); }
+
+        /* モバイル対応の微調整 */
+        @media (max-width: 600px) {
+            header { padding: 10px; gap: 5px; }
+            .header-logo-mizu { height: 28px; }
+            .header-logo-kb   { height: 32px; }
+            .header-bis-logo { height: 20px; }
+            .img-hero-logo { max-width: 85%; }
+            .btn { width: 95%; font-size: 1.1rem; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <img src="logo_mizu.jpg" alt="MIZUテック" class="header-logo-mizu">
+    <img src="IMG_9069 2.PNG" alt="KOBE BUILDERS" class="header-logo-kb">
+    <img src="logo_bis.jpg" alt="株式会社bis" class="header-bis-logo">
+</header>
+
+<section class="hero">
+    <div class="main-logo-container">
+        <img src="logo_mizu.jpg" alt="MIZUテック" class="img-hero-logo">
+    </div>
+    <div class="hero-subtext">
+        株式会社bisがお届けする、住まいの水回りトータルサポート
+    </div>
+</section>
+
+<div class="container">
+    <div style="text-align: center;">
+        <h2>大工と水道、二つのプロが在籍するからできること</h2>
+        <p>単なる修理で終わらせない。壁や床の復旧まで自社で完結する「ワンストップ施工」が私たちの強みです。</p>
+    </div>
+
+    <div class="flex-box">
+        <div class="card">
+            <h3>水道のスペシャリスト</h3>
+            <p>水漏れ、詰まり、配管設備更新。MIZUテックの熟練職人が、確実な技術でトラブルを根本から解決します。</p>
+        </div>
+        <div class="card">
+            <h3>大工のスペシャリスト</h3>
+            <p>修理に伴う内装の解体や復旧もお任せ。大工職人が、施工箇所を元通り以上に美しく仕上げます。</p>
+        </div>
+    </div>
+</div>
+
+<section class="cta-section">
+    <h2 style="color: #fff;">見積もり無料</h2>
+    <div class="btn-group">
+        <a href="tel:08038504554" class="btn btn-phone">📞 電話で問い合わせ</a>
+        <a href="mailto:nk@bis-company.jp" class="btn btn-mail">✉️ メールで問い合わせ</a>
+        <a href="https://bis-company.jp/" class="btn btn-bis" target="_blank">株式会社bis 公式サイト</a>
+    </div>
+</section>
+
+<footer>
+    &copy; 2026 株式会社bis | MIZUテック事業部
+</footer>
+
+</body>
+</html>
